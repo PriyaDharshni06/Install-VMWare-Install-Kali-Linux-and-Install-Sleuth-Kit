@@ -1,6 +1,6 @@
-# Install-VMWare-Install-Kali-Linux-and-Install-Sleuth-Kit
-### Name:
-### Reg No:
+# Ex - 01 - Install VMWare, Install Kali Linux and Install Sleuth Kit.
+### Name: PRIYA DHARSHNI S
+### Reg No: 212224100045
 ## AIM:
 
 To install VMware, set up Kali Linux as a virtual machine, and install Sleuth Kit for digital forensic analysis.
@@ -44,13 +44,19 @@ To install VMware, set up Kali Linux as a virtual machine, and install Sleuth Ki
 
 ## OUTPUT:
 **VIRTUAL BOX:**
+<img width="1917" height="1145" alt="image" src="https://github.com/user-attachments/assets/a805b4ce-ca6a-4d2e-b89f-5b456e4423fc" />
 
 
 **KALI LINUX:**
 
+<img width="1365" height="719" alt="image" src="https://github.com/user-attachments/assets/67898fb9-9c21-4ef9-aa64-00ed83b9df26" />
+
+
 
 
 **SLEUTH-KIT:**
+
+<img width="540" height="149" alt="image" src="https://github.com/user-attachments/assets/083bf466-612d-407b-b8fd-9a015d921392" />
 
 
 
